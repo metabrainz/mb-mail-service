@@ -56,17 +56,17 @@ jobs:
         run: gitlint --commits ${{ env.FROM_REF }}..${{ env.TO_REF }}
         if: always()
       - name: Formatting
-        uses: clechasseur/rs-cargo@95d06e9c9dfee0281fe6450f675ed7a40e551f3f # v5.1.2
+        uses: clechasseur/rs-cargo@2e364822370c3b580bb5c1f5d461cfb5b2100255 # v5.1.3
         with:
           command: fmt
           args: --check
       - name: Check
-        uses: clechasseur/rs-cargo@95d06e9c9dfee0281fe6450f675ed7a40e551f3f # v5.1.2
+        uses: clechasseur/rs-cargo@2e364822370c3b580bb5c1f5d461cfb5b2100255 # v5.1.3
         with:
           command: check
           args: --all-targets --all-features --locked
       - name: Linting
-        uses: clechasseur/rs-cargo@95d06e9c9dfee0281fe6450f675ed7a40e551f3f # v5.1.2
+        uses: clechasseur/rs-cargo@2e364822370c3b580bb5c1f5d461cfb5b2100255 # v5.1.3
         with:
           command: clippy
           args: --all-targets --all-features --locked
