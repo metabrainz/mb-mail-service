@@ -19,7 +19,6 @@ struct AccountStatus {
     /// "paused" or "unpaused"; unknown ones get neutral text
     outcome: String,
     url: String,
-    notification_settings_url: String,
 }
 
 pub(crate) fn account_status(params: Value, l: Locale) -> Result<Mjml, TemplateError> {
@@ -28,7 +27,6 @@ pub(crate) fn account_status(params: Value, l: Locale) -> Result<Mjml, TemplateE
         to_name: ref to_name_raw,
         outcome,
         url,
-        notification_settings_url,
     } = ctx.unwrap_or_default();
 
     let to_name = &encode_text(to_name_raw);
@@ -50,7 +48,7 @@ pub(crate) fn account_status(params: Value, l: Locale) -> Result<Mjml, TemplateE
             .push(view! { <p>{ Text::from(line).into() }</p> }.into());
     }
 
-    let button = tl!(l, account_status.button, outcome).to_string();
+    let button = tl!(l, account_status.button).to_string();
 
     Ok(view! {
         <mjml>
@@ -84,9 +82,6 @@ pub(crate) fn account_status(params: Value, l: Locale) -> Result<Mjml, TemplateE
                 <mj-divider padding="10px 15px" border-color="#F5F5F5" border-width="3px" />
                 <mj-text font-size="12px" color="#8D8D8D">
                     <p>{ Text::from(tl!(l, lb_account_email_about)).into() }</p>
-                    <p>
-                        <a href={notification_settings_url}>{ Text::from(tl!(l, change_notification_settings)).into() }</a>
-                    </p>
                     <p>{ Text::from(tl!(l, do_not_reply)).into() }</p>
                 </mj-text>
             </mj-column>

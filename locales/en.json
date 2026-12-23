@@ -193,7 +193,7 @@
         "info": "{ outcome, select, paused {We have paused your ListenBrainz account { name } because of a problem with your account.} unpaused {Your ListenBrainz account { name } has been restored and is now accepting listens again.} other {There is an update about your ListenBrainz account { name }.}}",
         "cause": "{ outcome, select, paused {This could be an issue with your submitter/scrobbler, or that you triggered an anti-bot protection.} other {}}",
         "contact": "{ outcome, select, paused {Please contact us if you have any questions about this.} other {}}",
-        "button": "{ outcome, select, other {Contact us}}"
+        "button": "Contact us"
     },
     "listenbrainz_signoff": "—  The ListenBrainz team",
     "task": {
