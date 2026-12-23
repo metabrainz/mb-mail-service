@@ -131,7 +131,7 @@ pub(crate) fn thanks(params: Value, l: Locale) -> Result<Mjml, TemplateError> {
                 </mj-wrapper>
 
                 <mj-text>
-                    <p><em>{ Text::from(tl!(l, metabrainz_signoff)).into() }</em></p>
+                    <p><em>{ Text::from(tl!(l, listenbrainz_signoff)).into() }</em></p>
                 </mj-text>
                 <mj-divider padding="10px 15px" border-color="#F5F5F5" border-width="3px" />
                 <mj-text font-size="12px" color="#8D8D8D">
