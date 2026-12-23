@@ -186,5 +186,23 @@
         "election_thanks": "Thank you to everyone who took part.",
         "not_forever_reminder": "Remember that editors can be proposed multiple times - many auto-editors are elected in repeat elections, after being asked to improve some aspects of their editing.",
         "election_outro": "Happy editing!"
+    },
+    "lb_account_email_about": "You are receiving this email because it is about your ListenBrainz account.",
+    "account_status": {
+        "subject": "{ outcome, select, paused {Your ListenBrainz account { name } has been paused and is not accepting incoming listens} unpaused {Your ListenBrainz account { name } has been unpaused and is accepting incoming listens} other {An update about your ListenBrainz account { name }}}",
+        "info": "{ outcome, select, paused {We have paused your ListenBrainz account { name } because of a problem with your account.} unpaused {Your ListenBrainz account { name } has been restored and is now accepting listens again.} other {There is an update about your ListenBrainz account { name }.}}",
+        "cause": "{ outcome, select, paused {This could be an issue with your submitter/scrobbler, or that you triggered an anti-bot protection.} other {}}",
+        "contact": "{ outcome, select, paused {Please contact us if you have any questions about this.} other {}}",
+        "button": "{ outcome, select, other {Contact us}}"
+    },
+    "listenbrainz_signoff": "—  The ListenBrainz team",
+    "task": {
+        "subject": "{ kind, select, listens_sync_action_needed {ListenBrainz { service } Importer Error} listens_sync_failed {ListenBrainz { service } Importer Error} listens_sync_warning {[Action required] Reconnect { service } to keep importing your history} data_export_completed {ListenBrainz User Data Export} other {{ outcome, select, completed {Your ListenBrainz task has finished} failed {Your ListenBrainz task failed} action_needed {Your ListenBrainz account needs your attention} warning {Your ListenBrainz account will need your attention soon} other {An update about your ListenBrainz account}}}}",
+        "intro": "{ kind, select, listens_sync_action_needed {We encountered an error while importing your listens from { service }.} listens_sync_failed {We encountered an error while importing your listens from { service }.} listens_sync_warning {{ service_id, select, spotify {{ service } <a href=\"https://developer.spotify.com/blog/2026-06-18-refresh-token-expiration\">requires you</a> to reconnect ListenBrainz every six months.} other {{ service } requires you to reconnect ListenBrainz every six months.}}} data_export_completed {We completed your requested data export.} other {{ outcome, select, completed {Something you started on ListenBrainz has finished.} failed {Something you started on ListenBrainz did not work.} action_needed {Something on your ListenBrainz account needs your attention.} warning {Something on your ListenBrainz account will need your attention soon.} other {There is an update about your ListenBrainz account.}}}}",
+        "reason": "{ reason, select, token_revoked {The error was as follows: { service } access was revoked.} user_not_found {The error was as follows: { service } user not found.} username_missing {The error was as follows: { service } username is missing.} private_profile {The error was as follows: Your { service } listening history is private.} service_error {The error was as follows: { service } is not responding.} other {}}",
+        "count": "{ name, select, imported {Imported: { count }} skipped {Skipped: { count }} other {{ label }: { count }}}",
+        "expires": "{ kind, select, listens_sync_warning {<strong>Your current { service } connection will stop working on { expires_on }.</strong>} data_export_completed {You can download it until { expires_on }.} other {This is available until { expires_on }.}}",
+        "action": "{ kind, select, listens_sync_action_needed {Please take a look at your { service } import page for more information.} listens_sync_failed {Please take a look at your { service } import page for more information.} listens_sync_warning {Please disconnect and reconnect { service } to keep your listening history imports running without interruption.} other {}}",
+        "button": "{ kind, select, listens_sync_action_needed {Go to your { service } import page} listens_sync_failed {Go to your { service } import page} listens_sync_warning {Reconnect { service }} data_export_completed {Download your data archive} other {Go to ListenBrainz}}"
     }
 }

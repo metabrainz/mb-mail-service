@@ -1,0 +1,13 @@
+[ListenBrainz]
+Hello ansh,
+
+There is an update about your ListenBrainz account ansh.
+*— The ListenBrainz team*
+You are receiving this email because it is about your ListenBrainz account.
+
+[Click here to change your email notification settings.][1]
+
+Do not reply to this message. For assistance please contact the team or the
+community.
+
+[1]: https://listenbrainz.org/settings/notifications/

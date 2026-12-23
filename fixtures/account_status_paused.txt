@@ -1,0 +1,21 @@
+[ListenBrainz]
+Hello ansh,
+
+We have paused your ListenBrainz account ansh because of a problem with your
+account.
+
+This could be an issue with your submitter/scrobbler, or that you triggered
+an anti-bot protection.
+
+Please contact us if you have any questions about this.
+[Contact us][1]
+*— The ListenBrainz team*
+You are receiving this email because it is about your ListenBrainz account.
+
+[Click here to change your email notification settings.][2]
+
+Do not reply to this message. For assistance please contact the team or the
+community.
+
+[1]: https://metabrainz.org/contact
+[2]: https://listenbrainz.org/settings/notifications/

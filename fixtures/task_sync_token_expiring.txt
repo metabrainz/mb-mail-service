@@ -1,0 +1,21 @@
+[ListenBrainz]
+Hello ansh,
+
+Spotify [requires you][1] to reconnect ListenBrainz every six months.
+
+**Your current Spotify connection will stop working on 15 January 2027.**
+
+Please disconnect and reconnect Spotify to keep your listening history
+imports running without interruption.
+[Reconnect Spotify][2]
+*— The ListenBrainz team*
+You are receiving this email because it is about your ListenBrainz account.
+
+[Click here to change your email notification settings.][3]
+
+Do not reply to this message. For assistance please contact the team or the
+community.
+
+[1]: https://developer.spotify.com/blog/2026-06-18-refresh-token-expiration
+[2]: https://listenbrainz.org/settings/music-services/details/
+[3]: https://listenbrainz.org/settings/notifications/

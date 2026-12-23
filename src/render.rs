@@ -292,4 +292,118 @@ mod test {
         let expected = expect_file!["../fixtures/subscription.txt"];
         expected.assert_eq(&res);
     }
+
+    async fn assert_rendered(
+        template_id: &str,
+        params: Value,
+        fixture: expect_test::ExpectFile,
+        text_fixture: expect_test::ExpectFile,
+    ) {
+        let (html, _) = super::render_template(template_id.to_string(), params, Locale::default())
+            .await
+            .unwrap();
+        fixture.assert_eq(&html);
+        text_fixture.assert_eq(&super::render_text(&html).await.unwrap());
+    }
+
+    #[tokio::test]
+    async fn account_status_paused() {
+        assert_rendered(
+            "account-status",
+            json!({
+                "to_name": "ansh",
+                "outcome": "paused",
+                "url": "https://metabrainz.org/contact",
+                "notification_settings_url": "https://listenbrainz.org/settings/notifications/"
+            }),
+            expect_file!["../fixtures/account_status_paused.html"],
+            expect_file!["../fixtures/account_status_paused.txt"],
+        )
+        .await;
+    }
+
+    #[tokio::test]
+    async fn account_status_unpaused() {
+        assert_rendered(
+            "account-status",
+            json!({
+                "to_name": "ansh",
+                "outcome": "unpaused",
+                "notification_settings_url": "https://listenbrainz.org/settings/notifications/"
+            }),
+            expect_file!["../fixtures/account_status_unpaused.html"],
+            expect_file!["../fixtures/account_status_unpaused.txt"],
+        )
+        .await;
+    }
+
+    #[tokio::test]
+    async fn account_status_unknown_outcome() {
+        assert_rendered(
+            "account-status",
+            json!({
+                "to_name": "ansh",
+                "outcome": "suspended",
+                "notification_settings_url": "https://listenbrainz.org/settings/notifications/"
+            }),
+            expect_file!["../fixtures/account_status_unknown.html"],
+            expect_file!["../fixtures/account_status_unknown.txt"],
+        )
+        .await;
+    }
+
+    #[tokio::test]
+    async fn task_data_export_completed() {
+        assert_rendered(
+            "task",
+            json!({"to_name": "ansh", "event_type": "data_export", "outcome": "completed", "url": "https://listenbrainz.org/settings/export/", "expires_on": "24 December 2026", "notification_settings_url": "https://listenbrainz.org/settings/notifications/"}),
+            expect_file!["../fixtures/task_data_export_completed.html"],
+            expect_file!["../fixtures/task_data_export_completed.txt"],
+        )
+        .await;
+    }
+
+    #[tokio::test]
+    async fn task_sync_token_revoked() {
+        assert_rendered(
+            "task",
+            json!({"to_name": "ansh", "event_type": "listens_sync", "outcome": "action_needed", "reason": "token_revoked", "service_id": "spotify", "service_name": "Spotify", "url": "https://listenbrainz.org/settings/music-services/details/", "notification_settings_url": "https://listenbrainz.org/settings/notifications/"}),
+            expect_file!["../fixtures/task_sync_token_revoked.html"],
+            expect_file!["../fixtures/task_sync_token_revoked.txt"],
+        )
+        .await;
+    }
+
+    #[tokio::test]
+    async fn task_sync_token_expiring() {
+        assert_rendered(
+            "task",
+            json!({"to_name": "ansh", "event_type": "listens_sync", "outcome": "warning", "reason": "token_expiring", "service_id": "spotify", "service_name": "Spotify", "expires_on": "15 January 2027", "url": "https://listenbrainz.org/settings/music-services/details/", "notification_settings_url": "https://listenbrainz.org/settings/notifications/"}),
+            expect_file!["../fixtures/task_sync_token_expiring.html"],
+            expect_file!["../fixtures/task_sync_token_expiring.txt"],
+        )
+        .await;
+    }
+
+    #[tokio::test]
+    async fn task_sync_new_importer_unknown_reason() {
+        assert_rendered(
+            "task",
+            json!({"to_name": "ansh", "event_type": "listens_sync", "outcome": "failed", "reason": "some_new_code", "service_id": "deezer", "service_name": "Deezer", "url": "https://listenbrainz.org/settings/music-services/details/", "notification_settings_url": "https://listenbrainz.org/settings/notifications/"}),
+            expect_file!["../fixtures/task_sync_new_importer_unknown_reason.html"],
+            expect_file!["../fixtures/task_sync_new_importer_unknown_reason.txt"],
+        )
+        .await;
+    }
+
+    #[tokio::test]
+    async fn task_new_event_type_with_counts() {
+        assert_rendered(
+            "task",
+            json!({"to_name": "ansh", "event_type": "listens_import", "outcome": "completed", "service_id": "maloja", "service_name": "Maloja", "counts": {"imported": 1200, "skipped": 3}, "url": "https://listenbrainz.org/settings/import/", "notification_settings_url": "https://listenbrainz.org/settings/notifications/"}),
+            expect_file!["../fixtures/task_new_event_type_with_counts.html"],
+            expect_file!["../fixtures/task_new_event_type_with_counts.txt"],
+        )
+        .await;
+    }
 }

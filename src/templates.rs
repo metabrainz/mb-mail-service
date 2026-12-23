@@ -3,6 +3,7 @@ use serde_json::Value;
 
 use crate::Locale;
 
+mod account_status;
 mod basic;
 mod cb_review;
 mod edit_note;
@@ -24,6 +25,7 @@ mod recording_pin;
 mod recording_recommendation;
 mod reset_password;
 mod subscription;
+mod task;
 mod thanks;
 mod verify_email;
 
@@ -60,6 +62,8 @@ pub fn get(template_id: &str) -> Option<Template> {
         "election-accepted" => Some(election_accepted::election_accepted),
         "election-rejected" => Some(election_rejected::election_rejected),
         "election-cancelled" => Some(election_cancelled::election_cancelled),
+        "account-status" => Some(account_status::account_status),
+        "task" => Some(task::task),
         _ => {
             tracing::warn!("Unknown email template requested: {}", template_id);
             None
