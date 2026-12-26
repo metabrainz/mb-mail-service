@@ -1,17 +1,17 @@
 {
     "greeting_line": "Sveiki, { name },",
     "do_not_reply": "Neatsakykite į šį laišką. Dėl pagalbos susisiekite su komanda arba bendruomene.",
-    "link_copy_info": "Jei paspaudus aukščiau nuorodą nepavyksta, vietoj to nukopijuokite ir įklijuokite URL adresą į naują naršyklės langą.",
+    "link_copy_info": "Jei paspaudus aukščiau nuorodą neveikia, vietoj to nukopijuokite ir įklijuokite URL adresą į naują naršyklės langą.",
     "edit_note": {
-        "title": "Pastaba pridėta prie jūsų redagavimo #{ edit_id }",
-        "top": "Prie redagavimo #{ edit_id } pridėta toliau esančia pastaba:",
+        "title": "Pridėta pastaba prie jūsų redagavimo #{ edit_id }",
+        "top": "Prie redagavimo #{ edit_id } pridėta žemiau pastaba:",
         "reply": "Kad atsakytumėte, pridėkite savo pastabą čia."
     },
     "editor_message": {
         "title": "„MusicBrainz“ pranešimas iš { from_name }: { subject }",
         "reply_email": "Arba atsakykite į šį laišką.",
-        "message_copy": "Tu išsiuntėte šį laišką į { to_name }",
-        "top": "„MusicBrainz“ naudotojas ''{ from_name }'' atsiuntė jums šį pranešimą:",
+        "message_copy": "Išsiuntėte šį laišką į { to_name }",
+        "top": "„MusicBrainz“ naudotojas { from_name } atsiuntė jums šį pranešimą:",
         "reply_link": "Kad atsakytumėte, spustelėkite čia ir nusiųskite { from_name } el. laišką.",
         "bubble_subject": "{ from_name }: { subject }"
     },
@@ -22,46 +22,46 @@
         "top": "Kad patvirtintumėte savo el. pašto adresą, spustelėkite toliau esančią nuorodą:"
     },
     "reset_password": {
-        "info": "Kažkas, tikriausiai jūs, paprašė iš naujo nustatyti „MusicBrainz“ slaptažodį.",
-        "action": "Kad iš naujo nustatytumėte slaptažodį, spustelėkite toliau esančią nuorodą:",
-        "contact": "Jei vis dar kyla problemų prisijungiant, parašyk mums.",
+        "info": "Kažkas, tikriausiai jūs, paprašė atkurti „MusicBrainz“ slaptažodį.",
+        "action": "Kad atkurtumėte slaptažodį, paspauskite žemiau nuorodą:",
+        "contact": "Jei vis dar kyla problemų prisijungiant, parašykite mums.",
         "in_error": "Jei šio prašymo nepradėjote ir manote, kad šį el. laišką gavote per klaidą, nesijaudinkite, jums nereikia imtis jokių tolesnių veiksmų ir galite drąsiai nekreipti dėmesio į šį el. laišką.",
         "title": "Slaptažodžio atkūrimo prašymas"
     },
     "email_in_use": {
         "title": "Jau naudojamas el. pašto adresas",
-        "action_username": "Jei pamiršai savo senąjį naudotojo vardą, gali jį atgauti pagal šią nuorodą:",
-        "action_password": "Tada, jei reikia, gali paprašyti iš naujo nustatyti slaptažodį pagal toliau pateiktą nuorodą:",
-        "info": "Paprašei patvirtinti šį el. pašto adresą „MusicBrainz“ paskyrai { user_name }, bet mūsų duomenų bazėje jau yra bent viena paskyra, naudojanti šį adresą.",
-        "in_error": "Jei šio prašymo nepradėjai ir manai, kad šį el. laišką gavai per klaidą, nesijaudink, tau nereikia imtis jokių tolesnių veiksmų ir gali drąsiai nekreipti dėmesio į šį el. laišką.",
-        "second_account": "Jei turi konkrečią priežastį, kodėl tau reikia antros paskyros (pavyzdžiui, nori paleisti robotą ir kad pastabos taip pat pasiektų tave šiuo adresu), parašyk mums. Mes išnagrinėsime tavo konkretų atvejį."
+        "action_username": "Jei pamiršote savo senąjį naudotojo vardą, jį galite atgauti pagal šią nuorodą:",
+        "action_password": "Jei reikia, galite paprašyti atkurti slaptažodį pagal žemiau nuorodą:",
+        "info": "Paprašėte patvirtinti šį el. pašto adresą „MusicBrainz“ paskyrai { user_name }, bet mūsų duomenų bazėje jau yra bent viena paskyra, naudojanti šį adresą.",
+        "in_error": "Jei šio prašymo nepradėjote ir manote, kad šį el. laišką gavote per klaidą, nesijaudinkite, jums nereikia imtis jokių tolesnių veiksmų ir galite drąsiai nekreipti dėmesio į šį el. laišką.",
+        "second_account": "Jei turite konkrečią priežastį, kodėl reikia antros paskyros (pavyzdžiui, norite paleisti robotą ir kad pastabos taip pat pasiektų jus šiuo adresu), parašykite mums. Mes išnagrinėsime jūsų konkretų atvejį."
     },
     "lost_username": {
         "title": "Prarastas naudotojo vardas",
-        "info": "Kažkas, tikriausiai tu, paprašė surasti su šiuo el. pašto adresu susietos „MusicBrainz“ paskyros naudotojo vardą.",
-        "username_is": "Tavo „MusicBrainz“ naudotojo vardas yra: { user_name }",
-        "reset_password": "Jei taip pat pamiršai slaptažodį, naudok šį naudotojo vardą ir el. pašto adresą, kad iš naujo nustatytum slaptažodį čia:",
-        "in_error": "Jei šio prašymo nepradėjai ir manai, kad šį el. laišką gavai per klaidą, nesijaudink, tau nereikia imtis jokių tolesnių veiksmų ir gali drąsiai nekreipti dėmesio į šį el. laišką."
+        "info": "Kažkas, tikriausiai jūs, paprašė surasti su šiuo el. pašto adresu susietos „MusicBrainz“ paskyros naudotojo vardą.",
+        "username_is": "Jūsų „MusicBrainz“ naudotojo vardas yra: { user_name }",
+        "reset_password": "Jei taip pat pamiršote slaptažodį, naudokite šį naudotojo vardą ir el. pašto adresą, kad atkurtumėte slaptažodį čia:",
+        "in_error": "Jei šio prašymo nepradėjote ir manote, kad šį el. laišką gavote per klaidą, nesijaudinkite, jums nereikia imtis jokių tolesnių veiksmų ir galite drąsiai nekreipti dėmesio į šį el. laišką."
     },
     "no_vote": {
-        "reply": "Kad atsakytum, pridėk savo pastabą adresu:",
-        "title": "Kažkas balsavo prieš tavo redagavimą #{ edit_id }",
-        "top": "„MusicBrainz“ naudotojas ''{ voter_name }'' balsavo prieš tavo redagavimą #{ edit_id }.",
-        "single_email": "Atkreipk dėmesį, kad šis el. laiškas nebus siunčiamas už kiekvieną balsavimą prieš redagavimą.",
-        "close_time": "Kad tu ir kiti redaktoriai turėtų laiko atsakyti, šis redagavimas, jei taikytina, bus atmestas ne anksčiau kaip { close_time }, tai yra po 72 valandų nuo šio el. laiško."
+        "reply": "Kad atsakytumėte, pridėkite savo pastabą adresu:",
+        "title": "Kažkas balsavo prieš jūsų redagavimą #{ edit_id }",
+        "top": "„MusicBrainz“ naudotojas { voter_name } balsavo prieš jūsų redagavimą #{ edit_id }.",
+        "single_email": "Atkreipkite dėmesį, kad šis el. laiškas nebus siunčiamas už kiekvieną balsavimą prieš redagavimą.",
+        "close_time": "Kad jūs ir kiti redaktoriai turėtumėte laiko atsakyti, šis redagavimas, jei taikoma, bus atmestas ne anksčiau kaip { close_time } – po 72 valandų nuo šio el. laiško išsiuntimo."
     },
     "editor_report": {
-        "top": "Redaktorius { reported_name } buvo praneštas nuo { from_name } dėl šios priežasties:",
-        "reply_email": "Į šį laišką gali atsakyti tiesiogiai.",
+        "top": "{ from_name } pranešė apie redaktorių { reported_name } dėl šios priežasties:",
+        "reply_email": "Į šį laišką galite atsakyti tiesiogiai.",
         "reporter_account": "Pranešėjo paskyra: ",
         "reported_account": "Pranešto naudotojo paskyra: ",
-        "title": "Redaktorius { reported_name } buvo praneštas nuo { from_name }",
-        "reply_no_email": "Pranešėjas nusprendė neatskleisti savo el. pašto adreso. Jei reikia, turėsi susisiekti su jais per jų naudotojo puslapį.",
-        "copy_title": "Tavo ataskaitos apie { reported_name } kopija",
-        "message_copy": "Tai – tavo ataskaitos „MusicBrainz“ redaktoriaus { reported_name } kopija"
+        "title": "Apie redaktorių { reported_name } pranešė { from_name }",
+        "reply_no_email": "Pranešėjas nusprendė neatskleisti savo el. pašto adreso. Jei reikia, turėsite susisiekti su jais per jų naudotojo puslapį.",
+        "copy_title": "Jūsų { reported_name } ataskaitos kopija",
+        "message_copy": "Tai – jūsų „MusicBrainz“ redaktoriaus { reported_name } ataskaitos kopija"
     },
     "subscription": {
-        "title": "Redagavimai tavo prenumeratoms",
+        "title": "Redagavimai jūsų prenumeratoms",
         "changes_sections": {
             "subscribed_collections": "Pakeitimai jūsų prenumeruojamoms kolekcijoms:",
             "subscribed_labels": "Pakeitimai jūsų prenumeruojamoms leidykloms:",
@@ -77,7 +77,7 @@
         "deleted_merged_info": "Kai kurie jūsų prenumeruojami atlikėjai, leidyklos ar kolekcijos buvo sujungti, ištrinti arba padaryti privatūs:",
         "deleted_item_with_edit": "{ item_type, select, artist {Atlikėjas} label {Leidykla} series {Serija} collection {Kolekcija} other {Nežinomas} } ''{ entity }'' – { reason } pagal #{ edit_id }",
         "entity_with_comment": "{ name } ({ comment })",
-        "info": "Pridėti nauji redagavimai esybėms, kuriuos esi užsiprenumeravęs (-usi).",
+        "info": "Pridėti nauji redagavimai esybėms, kuriuos esate užsiprenumeravę.",
         "open_edits_subscribed_entities": "Visi atviri redagavimai jūsų prenumeruojamiems esybėms",
         "thanks": "Dėkojame už prenumeratą ir balsavimą!",
         "about": "Tai – pranešimas apie tai, kad „MusicBrainz“ svetainėje buvo pridėta redagavimų atlikėjams, leidykloms, kolekcijoms ir redaktoriams, kuriuos užsiprenumeravote. ",
@@ -85,5 +85,42 @@
         "open_edits": "Visi atviri redagavimai:",
         "open_edits_subscribed_editors": "Visi atviri redagavimai jūsų prenumeruotiems redaktoriams"
     },
-    "change_subscription_settings": "Spustelėkite čia, kad pakeistumėte prenumeruojamo el. laiško nustatymus."
+    "change_subscription_settings": "Spauskite čia, kad pakeistumėte prenumeratos el. laiško nustatymus.",
+    "change_notification_settings": "Spauskite čia, kad pakeistumėte el. laiško pranešimų nustatymus.",
+    "lb_notification_about": "Gaunate šį laišką, nes jūsų „ListenBrainz“ paskyroje įjungti el. laiško pranešimai.",
+    "election_cancelled": {
+        "election_outro": "Linksmo redagavimo!",
+        "not_forever_reminder": "Atminkite, kad redaktoriai gali būti siūlomi keletą kartų. Daugelis autoredaktorių išrenkami pakartotiniuose balsavimuose, po to, kai jų paprašoma patobulinti tam tikrus redagavimo aspektus."
+    },
+    "election_start": {
+        "title": "Autoredaktoriaus balsavimas: { candidate_name }",
+        "salute": "Ei, autoredaktoriai!",
+        "opening_message": "Vyksta naujas balsavimas.",
+        "candidate": "<strong>Kandidatas</strong>: <a href=\"{candidate_url}\">{ candidate_name }</a>",
+        "proposer": "<strong>Siūlytojas</strong>: <a href=\"{proposer_url}\">{ proposer_name }</a>",
+        "election_rules_1": "Yra 1 savaitės laikotarpis, per kurį gali pasisiūlyti 2 pritarėjai.",
+        "election_rules_2": "Kai tik randami pritariančiųjų, prasideda 1 savaitės trukmės balsavimo laikotarpis.",
+        "election_rules_3": "Siūlytojas gali bet kuriuo metu atsiimti pasiūlymą.",
+        "election_rules_link_text": "Skaitykite daugiau apie balsavimo procesą.",
+        "autoeditor_link_text": "Skaitykite daugiau apie tai, ko tikimės iš savo autoredaktorių.",
+        "participate": "Kad balsuotumėte ar diskutuotumėte, apsilankykite mūsų forume:"
+    },
+    "election_open": {
+        "title": "Autoredaktoriaus balsavimas: { candidate_name }",
+        "salute": "Ei, autoredaktoriai!",
+        "opening_message": "Dabar jau galima balsuoti šiame balsavime.",
+        "candidate": "<strong>Kandidatas</strong>: <a href=\"{candidate_url}\">{ candidate_name }</a>",
+        "proposer": "<strong>Siūlytojas</strong>: <a href=\"{proposer_url}\">{ proposer_name }</a>",
+        "seconder_1": "<strong>Pirmasis pritarėjas</strong>: <a href=\"{seconder_1_url}\">{ seconder_1_name }</a>",
+        "seconder_2": "<strong>Antrasis pritarėjas</strong>: <a href=\"{seconder_2_url}\">{ seconder_2_name }</a>",
+        "election_rules_1": "Balsavimas truks 1 savaitę.",
+        "election_rules_2": "Siūlytojas gali bet kuriuo metu atsiimti pasiūlymą.",
+        "election_rules_link_text": "Skaitykite daugiau apie balsavimo procesą.",
+        "autoeditor_link_text": "Skaitykite daugiau apie tai, ko tikimės iš savo autoredaktorių.",
+        "participate": "Kad balsuotumėte ar diskutuotumėte, apsilankykite mūsų forume:"
+    },
+    "election_accepted": {
+        "title": "Autoredaktoriaus balsavimas: { candidate_name }",
+        "salute": "Ei, autoredaktoriai!"
+    }
 }
