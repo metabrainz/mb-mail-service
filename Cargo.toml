@@ -36,7 +36,7 @@ config = { version = "0.15.7", default-features = false, features = ["convert-ca
 monostate = "1.0.0"
 reqwest = { version = "0.13.0", default-features = false }
 metrics = "0.24.1"
-axum-prometheus = "0.10.0"
+axum-prometheus = "0.11.0"
 # metrics-exporter-prometheus = { version = "0.15.3", default-features = false, features = ["http-listener"] }
 git-testament = "0.2.6"
 html-escape = "0.3.0"
