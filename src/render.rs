@@ -292,4 +292,32 @@ mod test {
         let expected = expect_file!["../fixtures/subscription.txt"];
         expected.assert_eq(&res);
     }
+
+    #[tokio::test]
+    async fn task_wording_follows_event_outcome_and_reason() {
+        for (params, expected) in [
+            (
+                json!({"event_type": "data_export", "outcome": "completed", "expires_on": "24 December 2026"}),
+                "You can download it until 24 December 2026.",
+            ),
+            (
+                json!({"event_type": "listens_sync", "outcome": "action_needed", "reason": "token_revoked", "service_id": "spotify", "service_name": "Spotify"}),
+                "Spotify access was revoked.",
+            ),
+            (
+                json!({"event_type": "listens_sync", "outcome": "failed", "reason": "some_new_code", "service_id": "deezer", "service_name": "Deezer"}),
+                "error while importing your listens from Deezer.",
+            ),
+            (
+                json!({"event_type": "listens_import", "outcome": "completed", "counts": {"imported": 1200}}),
+                "Imported: 1200",
+            ),
+        ] {
+            let (html, _) = super::render_template("task".to_string(), params, Locale::default())
+                .await
+                .unwrap();
+            let text = super::render_text(&html).await.unwrap();
+            assert!(text.contains(expected), "missing {expected:?} in:\n{text}");
+        }
+    }
 }
