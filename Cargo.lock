@@ -857,7 +857,7 @@ dependencies = [
  "regex",
  "serde",
  "serde_json",
- "thiserror 2.0.27",
+ "thiserror 2.0.32",
  "typetag",
  "uuid",
 ]
@@ -1193,7 +1193,7 @@ dependencies = [
  "html5ever",
  "nom",
  "tendril",
- "thiserror 2.0.27",
+ "thiserror 2.0.32",
  "unicode-width",
 ]
 
@@ -1833,7 +1833,7 @@ dependencies = [
  "sentry",
  "serde",
  "serde_json",
- "thiserror 2.0.27",
+ "thiserror 2.0.32",
  "tokio",
  "tower",
  "tower-http 0.7.1",
@@ -1871,7 +1871,7 @@ dependencies = [
  "metrics",
  "metrics-util",
  "quanta",
- "thiserror 2.0.27",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -1913,7 +1913,7 @@ dependencies = [
  "serde",
  "serde_json",
  "syn 2.0.119",
- "thiserror 2.0.27",
+ "thiserror 2.0.32",
  "toml",
 ]
 
@@ -2833,7 +2833,7 @@ version = "2.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "71ea98a177596a4579881992bd2bd4af27772fc95d0e5f5668a8f9535eca6380"
 dependencies = [
- "thiserror 2.0.27",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -2862,7 +2862,7 @@ dependencies = [
  "quote",
  "syn 2.0.119",
  "syn_derive",
- "thiserror 2.0.27",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -2877,7 +2877,7 @@ dependencies = [
  "http 1.6.0",
  "mime",
  "rand 0.10.4",
- "thiserror 2.0.27",
+ "thiserror 2.0.32",
 ]
 
 [[package]]
@@ -3153,7 +3153,7 @@ dependencies = [
  "rand 0.10.4",
  "serde",
  "serde_json",
- "thiserror 2.0.27",
+ "thiserror 2.0.32",
  "time",
  "url",
  "uuid",
@@ -3437,11 +3437,11 @@ dependencies = [
 
 [[package]]
 name = "thiserror"
-version = "2.0.27"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ea02127266918ef4da7ab8c4599b7fbd21e7bc6627fc2454b9834b3a17cfb7c6"
+checksum = "9e8694ddce8283bcba300341399ee0ec1700ca7765170f9b03f85e5ec829a35c"
 dependencies = [
- "thiserror-impl 2.0.27",
+ "thiserror-impl 2.0.32",
 ]
 
 [[package]]
@@ -3457,9 +3457,9 @@ dependencies = [
 
 [[package]]
 name = "thiserror-impl"
-version = "2.0.27"
+version = "2.0.32"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8affb847cf9e2042115052c2c7103652ebffd3a83225849e2434b0266e7a0e1f"
+checksum = "dfb610aeb9fc84e5366be6490386efb0ea1525a3a194ddb143c6b2bfe6478a79"
 dependencies = [
  "proc-macro2",
  "quote",
